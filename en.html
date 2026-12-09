@@ -3,48 +3,40 @@
 <head>
   <!-- Google tag (gtag.js) google analytics & Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRXPFF7MLL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-WRXPFF7MLL');
-  gtag('config', 'AW-17039892783');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-17039892783/wJ4YCOXx0sEaEK_CoL0_',
-      'value': 1.0,
-      'currency': 'HKD',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
+    gtag('config', 'G-WRXPFF7MLL');
+    gtag('config', 'AW-17039892783');
+  </script>
 
   <meta charset="utf-8">
   <title>Hong Kong Shigakkai - Muso Shinden-ryu Iaido</title>
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <meta content="Hong Kong Shigakkai, Iaido, AJKF, All Japan Kendo Federation, Seitei Iaido, Muso Shinden-ryu, Japanese Swordsmanship, Bushido, Sensei Noriyasu Otsu, Sensei Chan Kwok On" name="keywords">
   <meta content="Hong Kong Shigakkai is dedicated to promoting Iaido in Hong Kong, helping those interested in Japanese Bushido culture appreciate traditional martial arts culture and spirit through regular practice, exchanges, and dan examinations." name="description">
-  <link rel="alternate" hreflang="zh-Hant" href="index.html">
-  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="canonical" href="https://hk-iaido.com/en.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hk-iaido.com/">
+  <link rel="alternate" hreflang="en" href="https://hk-iaido.com/en.html">
+  <link rel="alternate" hreflang="ja" href="https://hk-iaido.com/ja.html">
+  <link rel="alternate" hreflang="x-default" href="https://hk-iaido.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hk-iaido.com/en.html">
+  <meta property="og:title" content="Hong Kong Shigakkai - Muso Shinden-ryu Iaido">
+  <meta property="og:description" content="Hong Kong Shigakkai is dedicated to promoting Iaido in Hong Kong, helping those interested in Japanese Bushido culture appreciate traditional martial arts culture and spirit through regular practice, exchanges, and dan examinations.">
+  <meta property="og:image" content="https://hk-iaido.com/img/header1.jpg">
+  <meta property="og:locale" content="en_US">
 
   <!-- Favicons -->
   <link href="img/favicon.jpeg" rel="icon">
-  <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="img/favicon.jpeg" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Noto+Sans" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700|Noto+Sans+TC:400,500,700&display=swap" rel="stylesheet">
   <!-- Bootstrap CSS File -->
   <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -52,8 +44,6 @@ function gtag_report_conversion(url) {
   <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
   <link href="lib/animate/animate.min.css" rel="stylesheet">
   <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
-  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
 
   <!-- Main Stylesheet File -->
   <link href="css/style.css" rel="stylesheet">
@@ -74,13 +64,11 @@ function gtag_report_conversion(url) {
   <header id="header">
     <div class="container-fluid">
 
-      <div id="logo" class="pull-left">
+      <div id="logo">
         <h1><a href="#intro" class="scrollto">HK Shigakkai</a></h1>
-        <!-- Uncomment below if you prefer to use an image logo -->
-        <!-- <a href="#intro"><img src="img/logo.png" alt="" title="" /></a>-->
       </div>
 
-      <nav id="nav-menu-container">
+      <nav id="nav-menu-container" aria-label="Main navigation">
         <ul class="nav-menu">
           <li class="menu-active"><a href="#intro">Home</a></li>
           <li><a href="#about">About</a></li>
@@ -99,8 +87,13 @@ function gtag_report_conversion(url) {
               <a href="https://www.instagram.com/hk_shigakkai" target="_blank" rel="noopener noreferrer" class="instagram" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
             </div>
           </li>
-          <li class="nav-lang" aria-label="Language selector">
-            <a href="index.html" lang="zh-Hant">中文</a><span class="lang-sep">/</span><a href="en.html" class="lang-active" lang="en">EN</a>
+          <li class="menu-has-children nav-lang" aria-label="Language selector">
+            <a href="#" class="sf-with-ul" aria-haspopup="true" aria-expanded="false">EN</a>
+            <ul>
+              <li><a href="index.html" lang="zh-Hant">繁體中文</a></li>
+              <li><a href="en.html" class="lang-active" lang="en">English</a></li>
+              <li><a href="ja.html" lang="ja">日本語</a></li>
+            </ul>
           </li>
         </ul>
       </nav><!-- #nav-menu-container -->
@@ -112,14 +105,10 @@ function gtag_report_conversion(url) {
   ============================-->
   <section id="intro">
     <div class="intro-container">
-      <div id="introCarousel" class="carousel slide carousel-fade" data-ride="carousel">
-
-        <ol class="carousel-indicators"></ol>
-
-        <div class="carousel-inner" role="listbox">
-
+      <div id="introCarousel" class="carousel slide">
+        <div class="carousel-inner">
           <div class="carousel-item active">
-            <div class="carousel-background"><img src="img/header1.jpg" alt=""></div>
+            <div class="carousel-background"><img src="img/header1.jpg" alt="Hong Kong Shigakkai Iaido demonstration"></div>
             <div class="carousel-container">
               <div class="carousel-content">
                 <h2>Hong Kong Shigakkai</h2>
@@ -152,7 +141,7 @@ Upon learning that the three were only practicing privately in Hong Kong and had
           <div class="col-md-3 wow fadeInUp">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-mission.jpg" alt="" class="img-fluid">
+                <img src="img/about-mission.jpg" alt="Japanese katana tsuba detail" class="img-fluid">
                 <div class="icon"><i class="ion-ios-speedometer-outline"></i></div>
               </div>
               <h2 class="title">Our Mission</h2>
@@ -165,7 +154,7 @@ Upon learning that the three were only practicing privately in Hong Kong and had
           <div class="col-md-3 wow fadeInUp" data-wow-delay="0.1s">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-plan.jpg" alt="" class="img-fluid">
+                <img src="img/about-plan.jpg" alt="Iaido sageo cords" class="img-fluid">
                 <div class="icon"><i class="ion-ios-list-outline"></i></div>
               </div>
               <h2 class="title">Training Approach</h2>
@@ -178,7 +167,7 @@ Upon learning that the three were only practicing privately in Hong Kong and had
           <div class="col-md-3 wow fadeInUp" data-wow-delay="0.2s">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-vision.jpg" alt="" class="img-fluid">
+                <img src="img/about-vision.jpg" alt="Traditional sageo knot" class="img-fluid">
                 <div class="icon"><i class="ion-ios-eye-outline"></i></div>
               </div>
               <h2 class="title"><a href="#team" class="scrollto">Senior Instructors</a></h2>
@@ -191,7 +180,7 @@ Upon learning that the three were only practicing privately in Hong Kong and had
           <div class="col-md-3 wow fadeInUp" data-wow-delay="0.2s">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-member.jpg" alt="" class="img-fluid">
+                <img src="img/about-member.jpg" alt="Wooden bokken tsuba and tsuka" class="img-fluid">
                 <div class="icon"><i class="ion-ios-heart-outline"></i></div>
               </div>
               <h2 class="title">Honorary Life President</h2>
@@ -211,7 +200,7 @@ Upon learning that the three were only practicing privately in Hong Kong and had
     <section id="training">
       <div class="container">
 
-        <header class="section-header wow fadeInUp"><br>
+        <header class="section-header wow fadeInUp">
           <h3>Training, Events &amp; Examinations</h3>
         </header>
 
@@ -438,22 +427,15 @@ Upon learning that the three were only practicing privately in Hong Kong and had
     </div>
   </footer><!-- #footer -->
 
-  <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+  <a href="#" class="back-to-top" aria-label="Back to top"><i class="fa fa-chevron-up"></i></a>
 
   <!-- JavaScript Libraries -->
   <script src="lib/jquery/jquery.min.js"></script>
-  <script src="lib/jquery/jquery-migrate.min.js"></script>
   <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="lib/easing/easing.min.js"></script>
   <script src="lib/superfish/hoverIntent.js"></script>
   <script src="lib/superfish/superfish.min.js"></script>
   <script src="lib/wow/wow.min.js"></script>
-  <script src="lib/waypoints/waypoints.min.js"></script>
-  <script src="lib/counterup/counterup.min.js"></script>
-  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-  <script src="lib/isotope/isotope.pkgd.min.js"></script>
-  <script src="lib/lightbox/js/lightbox.min.js"></script>
-  <script src="lib/touchSwipe/jquery.touchSwipe.min.js"></script>
 
   <!-- Template Main Javascript File -->
   <script src="js/main.js"></script>

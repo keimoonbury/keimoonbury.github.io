@@ -10,10 +10,9 @@
 body {
   background: #fff;
   color: #666666;
-  /*font-family: "Open Sans", sans-serif;*/
-  font-family: "Montserrat", sans-serif;
-  /* font-family: 'Noto Sans', sans-serif; */
-  font-size: 20px;
+  font-family: "Montserrat", "Noto Sans TC", "Noto Sans JP", "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", "Yu Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 a {
@@ -34,7 +33,7 @@ p {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Montserrat", sans-serif;
+  font-family: "Montserrat", "Noto Sans TC", "Noto Sans JP", "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", "Yu Gothic", sans-serif;
   font-weight: 400;
   margin: 0 0 20px 0;
   padding: 0;
@@ -46,7 +45,6 @@ h1, h2, h3, h4, h5, h6 {
   display: none;
   background: #ff0000;
   color: #fff;
-  display: inline-block;
   width: 44px;
   height: 44px;
   text-align: center;
@@ -74,8 +72,8 @@ h1, h2, h3, h4, h5, h6 {
 # Header
 --------------------------------------------------------------*/
 #header {
-  padding: 30px 0;
-  height: 92px;
+  padding: 20px 0;
+  min-height: 76px;
   position: fixed;
   left: 0;
   top: 0;
@@ -84,31 +82,45 @@ h1, h2, h3, h4, h5, h6 {
   z-index: 997;
 }
 
+#header .container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
 #header.header-scrolled {
   background: rgba(0, 0, 0, 0.9);
-  padding: 20px 0;
-  height: 72px;
+  padding: 14px 0;
+  min-height: 64px;
   transition: all 0.5s;
 }
 
 #header #logo {
-  float: left;
+  flex-shrink: 0;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   #header #logo {
-    padding-left: 60px;
+    padding-left: 48px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  #header #logo {
+    padding-left: 16px;
   }
 }
 
 #header #logo h1 {
-  font-size: 34px;
+  font-size: 32px;
   margin: 0;
   padding: 0;
   line-height: 1;
-  font-family: "Montserrat", sans-serif;
+  font-family: "Montserrat", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
   font-weight: 700;
-  letter-spacing: 3px;
+  letter-spacing: 2px;
+  white-space: nowrap;
 }
 
 #header #logo h1 a, #header #logo h1 a:hover {
@@ -142,11 +154,26 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #intro .carousel-item {
+  position: relative;
   width: 100%;
   height: 100vh;
+  overflow: hidden;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+#intro .carousel-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+#intro .carousel-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 #intro .carousel-item::before {
@@ -159,6 +186,7 @@ h1, h2, h3, h4, h5, h6 {
   right: 0;
   left: 0;
   bottom: 0;
+  z-index: 1;
 }
 
 #intro .carousel-container {
@@ -170,6 +198,7 @@ h1, h2, h3, h4, h5, h6 {
   top: 0;
   left: 0;
   right: 0;
+  z-index: 2;
 }
 
 #intro .carousel-content {
@@ -190,9 +219,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #intro p {
-  width: 80%;
+  width: 85%;
   margin: 0 auto 30px auto;
   color: #fff;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+  #intro p {
+    font-size: 15px;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -291,7 +328,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .nav-menu > li {
-  float: left;
+  display: flex;
+  align-items: center;
 }
 
 .nav-menu li:hover > ul,
@@ -328,41 +366,89 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Nav Meu Container */
 #nav-menu-container {
-  float: right;
   margin: 0;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   #nav-menu-container {
-    padding-right: 60px;
+    padding-right: 48px;
   }
 }
 
-@media (max-width: 768px) {
+@media (min-width: 992px) and (max-width: 1199px) {
+  #nav-menu-container {
+    padding-right: 16px;
+  }
+}
+
+@media (max-width: 991px) {
   #nav-menu-container {
     display: none;
   }
 }
 
 /* Nav Meu Styling */
+.nav-menu {
+  display: flex;
+  align-items: center;
+}
+
 .nav-menu a {
-  padding: 0 8px 10px 8px;
+  padding: 4px 7px 6px 7px;
   text-decoration: none;
   display: inline-block;
   color: #fff;
-  font-family: "Montserrat", sans-serif;
+  font-family: "Montserrat", "Noto Sans TC", "Noto Sans JP", "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", "Yu Gothic", sans-serif;
   font-weight: 700;
-  font-size: 18px;
+  font-size: 16px;
   text-transform: uppercase;
   outline: none;
 }
 
-.nav-menu li:hover > a, .nav-menu > .menu-active > a {
+@media (min-width: 992px) and (max-width: 1199px) {
+  .nav-menu a {
+    padding: 4px 5px 6px 5px;
+    font-size: 14px;
+  }
+}
+
+.nav-menu li:hover > a, .nav-menu > .menu-active > a,
+.nav-menu .social-links a:hover {
   color: #FF0000;
 }
 
+.nav-menu .nav-lang > a.sf-with-ul {
+  padding-right: 26px;
+}
+
+.nav-menu .nav-lang > a.sf-with-ul:after {
+  right: 8px;
+  top: 4px;
+}
+
+.nav-menu .nav-lang ul {
+  left: auto;
+  right: 0;
+  min-width: 130px;
+}
+
+.nav-menu .nav-lang ul li {
+  min-width: 110px;
+}
+
+.nav-menu .nav-lang ul li a.lang-active {
+  color: #FF0000;
+  font-weight: 700;
+}
+
 .nav-menu > li {
-  margin-left: 10px;
+  margin-left: 8px;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .nav-menu > li {
+    margin-left: 4px;
+  }
 }
 
 .nav-menu ul {
@@ -413,7 +499,7 @@ h1, h2, h3, h4, h5, h6 {
   color: #fff;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 991px) {
   #mobile-nav-toggle {
     display: inline;
   }
@@ -439,6 +525,10 @@ h1, h2, h3, h4, h5, h6 {
   list-style: none;
 }
 
+#mobile-nav ul ul {
+  display: none;
+}
+
 #mobile-nav ul li {
   position: relative;
 }
@@ -455,7 +545,7 @@ h1, h2, h3, h4, h5, h6 {
   display: block;
   outline: none;
   font-weight: 700;
-  font-family: "Montserrat", sans-serif;
+  font-family: "Montserrat", "Noto Sans TC", "Noto Sans JP", sans-serif;
 }
 
 #mobile-nav ul li a:hover {
@@ -466,16 +556,17 @@ h1, h2, h3, h4, h5, h6 {
   padding-left: 30px;
 }
 
-#mobile-nav ul .menu-has-children i {
+#mobile-nav ul .menu-has-children > i {
   position: absolute;
+  top: 0;
   right: 0;
   z-index: 99;
-  padding: 15px;
+  padding: 12px 15px;
   cursor: pointer;
   color: #fff;
 }
 
-#mobile-nav ul .menu-has-children i.fa-chevron-up {
+#mobile-nav ul .menu-has-children > i.fa-chevron-up {
   color: #FF0000;
 }
 
@@ -484,6 +575,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #mobile-nav ul .menu-item-active {
+  color: #FF0000;
+}
+
+#mobile-nav ul li.nav-lang ul li a.lang-active {
   color: #FF0000;
 }
 
@@ -627,11 +722,16 @@ body.mobile-nav-active #mobile-nav-toggle {
   z-index: 10;
 }
 
+#about .about-cols > div {
+  display: flex;
+  margin-bottom: 20px;
+}
+
 #about .about-col {
   background: #fff;
   border-radius: 0 0 4px 4px;
   box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
-  margin-bottom: 20px;
+  width: 100%;
 }
 
 #about .about-col .img {
@@ -639,6 +739,9 @@ body.mobile-nav-active #mobile-nav-toggle {
 }
 
 #about .about-col .img img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
   border-radius: 4px 4px 0 0;
 }
 
@@ -690,55 +793,55 @@ body.mobile-nav-active #mobile-nav-toggle {
 }
 
 #about .about-col p {
-  font-size: 18px;
-  line-height: 24px;
+  font-size: 15px;
+  line-height: 1.7;
   color: #333;
   margin-bottom: 0;
   padding: 0 20px 20px 20px;
 }
 
-/* Services Section
+/* Services / Training Section
 --------------------------------*/
-#services {
+#services, #training {
   background: #fff;
   background-size: cover;
   padding: 60px 0 40px 0;
 }
 
-#services .box {
+#services .box, #training .box {
   margin-bottom: 30px;
 }
 
-#services .icon {
+#services .icon, #training .icon {
   float: left;
 }
 
-#services .icon i {
+#services .icon i, #training .icon i {
   color: #FF0000;
   font-size: 36px;
   line-height: 1;
   transition: 0.5s;
 }
 
-#services .title {
+#services .title, #training .title {
   margin-left: 60px;
   font-weight: 700;
   margin-bottom: 15px;
   font-size: 18px;
 }
 
-#services .title a {
+#services .title a, #training .title a {
   color: #111;
 }
 
-#services .box:hover .title a {
+#services .box:hover .title a, #training .box:hover .title a {
   color: #FF0000;
 }
 
-#services .description {
-  font-size: 14px;
+#services .description, #training .description {
+  font-size: 15px;
   margin-left: 60px;
-  line-height: 24px;
+  line-height: 1.7;
   margin-bottom: 0;
 }
 
@@ -780,10 +883,22 @@ body.mobile-nav-active #mobile-nav-toggle {
   border: 2px solid #FF0000;
 }
 
-/* Call To Action Section
+/* History & Achievements Section
 --------------------------------*/
 #skills {
   padding: 60px 0;
+}
+
+#skills .skills-content ul {
+  padding-left: 22px;
+  margin: 0;
+}
+
+#skills .skills-content li {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 8px;
+  color: #333;
 }
 
 #skills .progress {
@@ -896,6 +1011,9 @@ body.mobile-nav-active #mobile-nav-toggle {
 }
 
 #portfolio .portfolio-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
   box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
   transition: 0.3s;
 }
@@ -905,9 +1023,9 @@ body.mobile-nav-active #mobile-nav-toggle {
 }
 
 #portfolio .portfolio-item {
+  display: flex;
   position: relative;
-  height: 360px;
-  overflow: hidden;
+  margin-bottom: 30px;
 }
 
 #portfolio .portfolio-item figure {
@@ -917,6 +1035,19 @@ body.mobile-nav-active #mobile-nav-toggle {
   position: relative;
   border-radius: 4px 4px 0 0;
   margin: 0;
+}
+
+#portfolio .portfolio-item figure a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#portfolio .portfolio-item figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s;
 }
 
 #portfolio .portfolio-item figure:hover img {
@@ -972,19 +1103,27 @@ body.mobile-nav-active #mobile-nav-toggle {
 }
 
 #portfolio .portfolio-item .portfolio-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   background: #fff;
   text-align: center;
-  padding: 30px;
-  height: 90px;
+  padding: 24px 15px;
+  min-height: 90px;
   border-radius: 0 0 3px 3px;
 }
 
 #portfolio .portfolio-item .portfolio-info h4 {
   font-size: 18px;
-  line-height: 1px;
+  line-height: 1.4;
   font-weight: 700;
-  margin-bottom: 18px;
+  margin-bottom: 8px;
   padding-bottom: 0;
+}
+
+#portfolio .portfolio-item .portfolio-info h4:last-child {
+  margin-bottom: 0;
 }
 
 #portfolio .portfolio-item .portfolio-info h4 a {
@@ -1129,6 +1268,21 @@ body.mobile-nav-active #mobile-nav-toggle {
   margin-bottom: 20px;
   background: #FFF;
   position: relative;
+}
+
+#team .member img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+#team .member p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
 }
 
 #team .member .member-info {

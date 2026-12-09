@@ -3,48 +3,40 @@
 <head>
   <!-- Google tag (gtag.js) google analytics & Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRXPFF7MLL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-WRXPFF7MLL');
-  gtag('config', 'AW-17039892783');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-17039892783/wJ4YCOXx0sEaEK_CoL0_',
-      'value': 1.0,
-      'currency': 'HKD',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
+    gtag('config', 'G-WRXPFF7MLL');
+    gtag('config', 'AW-17039892783');
+  </script>
 
   <meta charset="utf-8">
   <title>香港志學會 - 夢想神傳流居合道</title>
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <meta content="香港志學會, 居合道, 日本全劍連, 制定居合, 夢想神傳流, 居合劍術, 劍道連盟居合道部, 武士道, 大津憲養老師, 陳國安老師, iaido, All Japan Kendo Federation, AJKF" name="keywords">
   <meta content="香港志學會致力於在香港推廣居合道，讓有志認識日本武士道文化的人士，透過恆常練習、交流活動及段位審查，全面了解日本傳統武道文化與精神。" name="description">
-  <link rel="alternate" hreflang="zh-Hant" href="index.html">
-  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="canonical" href="https://hk-iaido.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hk-iaido.com/">
+  <link rel="alternate" hreflang="en" href="https://hk-iaido.com/en.html">
+  <link rel="alternate" hreflang="ja" href="https://hk-iaido.com/ja.html">
+  <link rel="alternate" hreflang="x-default" href="https://hk-iaido.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hk-iaido.com/">
+  <meta property="og:title" content="香港志學會 - 夢想神傳流居合道">
+  <meta property="og:description" content="香港志學會致力於在香港推廣居合道，讓有志認識日本武士道文化的人士，透過恆常練習、交流活動及段位審查，全面了解日本傳統武道文化與精神。">
+  <meta property="og:image" content="https://hk-iaido.com/img/header1.jpg">
+  <meta property="og:locale" content="zh_HK">
 
   <!-- Favicons -->
   <link href="img/favicon.jpeg" rel="icon">
-  <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="img/favicon.jpeg" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Noto+Sans" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700|Noto+Sans+TC:400,500,700&display=swap" rel="stylesheet">
   <!-- Bootstrap CSS File -->
   <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
@@ -52,8 +44,6 @@ function gtag_report_conversion(url) {
   <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
   <link href="lib/animate/animate.min.css" rel="stylesheet">
   <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
-  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
 
   <!-- Main Stylesheet File -->
   <link href="css/style.css" rel="stylesheet">
@@ -74,13 +64,11 @@ function gtag_report_conversion(url) {
   <header id="header">
     <div class="container-fluid">
 
-      <div id="logo" class="pull-left">
+      <div id="logo">
         <h1><a href="#intro" class="scrollto">香港志學會</a></h1>
-        <!-- Uncomment below if you prefer to use an image logo -->
-        <!-- <a href="#intro"><img src="img/logo.png" alt="" title="" /></a>-->
       </div>
 
-      <nav id="nav-menu-container">
+      <nav id="nav-menu-container" aria-label="主導覽列">
         <ul class="nav-menu">
           <li class="menu-active"><a href="#intro">主頁</a></li>
           <li><a href="#about">關於我們</a></li>
@@ -88,30 +76,24 @@ function gtag_report_conversion(url) {
           <li><a href="#portfolio">活動照片</a></li>
           <li><a href="#team">資深指導</a></li>
           <li><a href="#skills">歷史與成就</a></li>
-          <!--
-          <li><a href="#team">Team</a></li>
-          <li class="menu-has-children"><a href="">Drop Down</a>
-            <ul>
-              <li><a href="#">Drop Down 1</a></li>
-              <li><a href="#">Drop Down 3</a></li>
-              <li><a href="#">Drop Down 4</a></li>
-              <li><a href="#">Drop Down 5</a></li>
-            </ul>
-          </li>
-        -->
           <li><a href="#contact">聯絡我們</a></li>
           <li>
             <div class="social-links">
-              <a href="https://www.facebook.com/%E5%BF%97%E5%AD%B8%E6%9C%83-325749664152693/" target="_blank" rel="noopener noreferrer" class="facebook"><i class="fa fa-facebook"></i></a>
+              <a href="https://www.facebook.com/%E5%BF%97%E5%AD%B8%E6%9C%83-325749664152693/" target="_blank" rel="noopener noreferrer" class="facebook" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
             </div>
           </li>
           <li>
             <div class="social-links">
-              <a href="https://www.instagram.com/hk_shigakkai" target="_blank" rel="noopener noreferrer" class="instagram"><i class="fa fa-instagram"></i></a>
+              <a href="https://www.instagram.com/hk_shigakkai" target="_blank" rel="noopener noreferrer" class="instagram" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
             </div>
           </li>
-          <li class="nav-lang" aria-label="Language selector">
-            <a href="index.html" class="lang-active" lang="zh-Hant">中文</a><span class="lang-sep">/</span><a href="en.html" lang="en">EN</a>
+          <li class="menu-has-children nav-lang" aria-label="語言選擇">
+            <a href="#" class="sf-with-ul" aria-haspopup="true" aria-expanded="false">中文</a>
+            <ul>
+              <li><a href="index.html" class="lang-active" lang="zh-Hant">繁體中文</a></li>
+              <li><a href="en.html" lang="en">English</a></li>
+              <li><a href="ja.html" lang="ja">日本語</a></li>
+            </ul>
           </li>
         </ul>
       </nav><!-- #nav-menu-container -->
@@ -123,73 +105,23 @@ function gtag_report_conversion(url) {
   ============================-->
   <section id="intro">
     <div class="intro-container">
-      <div id="introCarousel" class="carousel  slide carousel-fade" data-ride="carousel">
-
-        <ol class="carousel-indicators"></ol>
-
-        <div class="carousel-inner" role="listbox">
-
+      <div id="introCarousel" class="carousel slide">
+        <div class="carousel-inner">
           <div class="carousel-item active">
-            <div class="carousel-background"><img src="img/header1.jpg" alt=""></div>
+            <div class="carousel-background"><img src="img/header1.jpg" alt="香港志學會居合道演武"></div>
             <div class="carousel-container">
               <div class="carousel-content">
                 <h2>香港志學會</h2>
                 <p>日本新潟縣劍道連盟居合道部會 —— 新潟支部（海外），師承夢想神傳流大津憲養老師（八段）。本會現由資深部員主理，並由永遠榮譽會長陳國安老師擔任顧問，主要研習全日本劍道連盟制定居合及夢想神傳流古流居合劍術。</p>
-                <!--<a href="#featured-services" class="btn-get-started scrollto">Get Started</a>-->
-
               </div>
-
             </div>
           </div>
         </div>
-
-        <!--
-        <a class="carousel-control-prev" href="#introCarousel" role="button" data-slide="prev">
-          <span class="carousel-control-prev-icon ion-chevron-left" aria-hidden="true"></span>
-          <span class="sr-only">Previous</span>
-        </a>
-
-        <a class="carousel-control-next" href="#introCarousel" role="button" data-slide="next">
-          <span class="carousel-control-next-icon ion-chevron-right" aria-hidden="true"></span>
-          <span class="sr-only">Next</span>
-        </a>
-      -->
       </div>
     </div>
   </section><!-- #intro -->
 
   <main id="main">
-
-    <!--==========================
-      Featured Services Section
-    ============================-->
-    <!--
-    <section id="featured-services">
-      <div class="container">
-        <div class="row">
-
-          <div class="col-lg-4 box">
-            <i class="ion-ios-bookmarks-outline"></i>
-            <h4 class="title"><a href="">Lorem Ipsum Delino</a></h4>
-            <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident</p>
-          </div>
-
-          <div class="col-lg-4 box box-bg">
-            <i class="ion-ios-stopwatch-outline"></i>
-            <h4 class="title"><a href="">Dolor Sitema</a></h4>
-            <p class="description">Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat tarad limino ata</p>
-          </div>
-
-          <div class="col-lg-4 box">
-            <i class="ion-ios-heart-outline"></i>
-            <h4 class="title"><a href="">Sed ut perspiciatis</a></h4>
-            <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-  --><!-- #featured-services -->
 
     <!--==========================
       About Us Section
@@ -208,7 +140,7 @@ function gtag_report_conversion(url) {
           <div class="col-md-3 wow fadeInUp">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-mission.jpg" alt="" class="img-fluid">
+                <img src="img/about-mission.jpg" alt="日本刀劍鐔細節" class="img-fluid">
                 <div class="icon"><i class="ion-ios-speedometer-outline"></i></div>
               </div>
               <h2 class="title">本會宗旨</h2>
@@ -221,7 +153,7 @@ function gtag_report_conversion(url) {
           <div class="col-md-3 wow fadeInUp" data-wow-delay="0.1s">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-plan.jpg" alt="" class="img-fluid">
+                <img src="img/about-plan.jpg" alt="居合道刀鞘下緒" class="img-fluid">
                 <div class="icon"><i class="ion-ios-list-outline"></i></div>
               </div>
               <h2 class="title">修習方針</h2>
@@ -234,7 +166,7 @@ function gtag_report_conversion(url) {
           <div class="col-md-3 wow fadeInUp" data-wow-delay="0.2s">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-vision.jpg" alt="" class="img-fluid">
+                <img src="img/about-vision.jpg" alt="傳統編織下緒結法" class="img-fluid">
                 <div class="icon"><i class="ion-ios-eye-outline"></i></div>
               </div>
               <h2 class="title"><a href="#team" class="scrollto">資深指導</a></h2>
@@ -247,7 +179,7 @@ function gtag_report_conversion(url) {
           <div class="col-md-3 wow fadeInUp" data-wow-delay="0.2s">
             <div class="about-col">
               <div class="img">
-                <img src="img/about-member.jpg" alt="" class="img-fluid">
+                <img src="img/about-member.jpg" alt="木刀劍鐔與柄部" class="img-fluid">
                 <div class="icon"><i class="ion-ios-heart-outline"></i></div>
               </div>
               <h2 class="title">永遠榮譽會長</h2>
@@ -262,14 +194,13 @@ function gtag_report_conversion(url) {
     </section><!-- #about -->
 
     <!--==========================
-      Services Section
+      Training Section
     ============================-->
     <section id="training">
       <div class="container">
 
-        <header class="section-header wow fadeInUp"><br>
+        <header class="section-header wow fadeInUp">
           <h3>訓練、活動與考試</h3>
-          <!--<p>Organized activity aimed at imparting information and/or instructions to improve the recipient's performance or to help him or her attain a required level of knowledge or skill. ... Upon accepting her new job, Joyce was told she would need to head to Sacramento next Thursday to begin.</p>-->
         </header>
 
         <div class="row">
@@ -294,174 +225,27 @@ function gtag_report_conversion(url) {
             <h4 class="title">段位考試</h4>
             <p class="description">透過參加正式段位審查，會員可獲全日本劍道連盟的專業認證；會員每年夏天亦會前往日本新潟參加講習會及升段考試。</p>
           </div>
-          <!--
-          <div class="col-lg-4 col-md-6 box wow bounceInUp" data-wow-delay="0.1s" data-wow-duration="1.4s">
-            <div class="icon"><i class="ion-ios-speedometer-outline"></i></div>
-            <h4 class="title"><a href="">Magni Dolores</a></h4>
-            <p class="description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
-          </div>
-          <div class="col-lg-4 col-md-6 box wow bounceInUp" data-wow-delay="0.1s" data-wow-duration="1.4s">
-            <div class="icon"><i class="ion-ios-barcode-outline"></i></div>
-            <h4 class="title"><a href="">Nemo Enim</a></h4>
-            <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque</p>
-          </div>
-          <div class="col-lg-4 col-md-6 box wow bounceInUp" data-wow-delay="0.1s" data-wow-duration="1.4s">
-            <div class="icon"><i class="ion-ios-people-outline"></i></div>
-            <h4 class="title"><a href="">Eiusmod Tempor</a></h4>
-            <p class="description">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi</p>
-          </div>
-        -->
         </div>
 
       </div>
-    </section><!-- #services -->
-
-    <!--==========================
-      Call To Action Section
-    ============================-->
-    <!--
-    <section id="call-to-action" class="wow fadeIn">
-      <div class="container text-center">
-        <h3>Call To Action</h3>
-        <p> Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-        <a class="cta-btn" href="#">Call To Action</a>
-      </div>
-    </section>
-  -->
-    <!-- #call-to-action -->
-
-    <!--==========================
-      Skills Section
-    ============================-->
-    <!--
-    <section id="skills">
-      <div class="container">
-
-        <header class="section-header">
-          <h3>Our Skills</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip</p>
-        </header>
-
-        <div class="skills-content">
-
-          <div class="progress">
-            <div class="progress-bar bg-success" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
-              <span class="skill">HTML <i class="val">100%</i></span>
-            </div>
-          </div>
-
-          <div class="progress">
-            <div class="progress-bar bg-info" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-              <span class="skill">CSS <i class="val">90%</i></span>
-            </div>
-          </div>
-
-          <div class="progress">
-            <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-              <span class="skill">JavaScript <i class="val">75%</i></span>
-            </div>
-          </div>
-
-          <div class="progress">
-            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
-              <span class="skill">Photoshop <i class="val">55%</i></span>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-  -->
-    <!--==========================
-      Facts Section
-    ============================-->
-    <!--
-    <section id="facts"  class="wow fadeIn">
-      <div class="container">
-
-        <header class="section-header">
-          <h3>Facts</h3>
-          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque</p>
-        </header>
-
-        <div class="row counters">
-
-  				<div class="col-lg-3 col-6 text-center">
-            <span data-toggle="counter-up">274</span>
-            <p>Clients</p>
-  				</div>
-
-          <div class="col-lg-3 col-6 text-center">
-            <span data-toggle="counter-up">421</span>
-            <p>Projects</p>
-  				</div>
-
-          <div class="col-lg-3 col-6 text-center">
-            <span data-toggle="counter-up">1,364</span>
-            <p>Hours Of Support</p>
-  				</div>
-
-          <div class="col-lg-3 col-6 text-center">
-            <span data-toggle="counter-up">18</span>
-            <p>Hard Workers</p>
-  				</div>
-
-  			</div>
-
-        <div class="facts-img">
-          <img src="img/facts-img.png" alt="" class="img-fluid">
-        </div>
-
-      </div>
-    </section>
-  -->
-  <!-- #facts -->
+    </section><!-- #training -->
 
     <!--==========================
       Portfolio Section
     ============================-->
 
-    <section id="portfolio"  class="section-bg" >
+    <section id="portfolio" class="section-bg">
       <div class="container">
 
         <header class="section-header">
           <h3 class="section-title">活動照片</h3>
         </header>
-        <!--
-        <div class="row">
-          <div class="col-lg-12">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">App</li>
-              <li data-filter=".filter-card">Card</li>
-              <li data-filter=".filter-web">Web</li>
-            </ul>
-          </div>
-        </div>
-      -->
+
         <div class="row portfolio-container">
-
-          <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-web wow fadeInUp" data-wow-delay="0.2s">
-            <div class="portfolio-wrap">
-              <figure>
-
-                <img src="img/portfolio/web1.jpg" class="img-fluid" alt="">
-           
-           
-       
-              </figure>
-
-              <div class="portfolio-info">
-                <h4>2018年度講習會</h4>
-              </div>
-            </div>
-          </div> -->
           <div class="col-lg-4 col-md-6 portfolio-item filter-web wow fadeInUp" data-wow-delay="0.1s">
             <div class="portfolio-wrap">
               <figure>
                 <a href="https://www.facebook.com/media/set/?set=a.1348098997331007&type=3" target="_blank" rel="noopener noreferrer"><img src="img/portfolio/web4.jpg" class="img-fluid" alt="第九屆日本武術交流會（2025）"></a>
-                
               </figure>
 
               <div class="portfolio-info">
@@ -469,12 +253,11 @@ function gtag_report_conversion(url) {
               </div>
             </div>
           </div>
-          
+
           <div class="col-lg-4 col-md-6 portfolio-item filter-web wow fadeInUp" data-wow-delay="0.1s">
             <div class="portfolio-wrap">
               <figure>
                 <a href="https://www.facebook.com/media/set/?set=a.1212667580874150&type=3" target="_blank" rel="noopener noreferrer"><img src="img/portfolio/web1.jpg" class="img-fluid" alt="2025 居合道升段試"></a>
-                
               </figure>
 
               <div class="portfolio-info">
@@ -482,12 +265,11 @@ function gtag_report_conversion(url) {
               </div>
             </div>
           </div>
-          
+
           <div class="col-lg-4 col-md-6 portfolio-item filter-web wow fadeInUp" data-wow-delay="0.1s">
             <div class="portfolio-wrap">
               <figure>
                 <a href="https://www.facebook.com/media/set/?set=a.1140650254742550&type=3" target="_blank" rel="noopener noreferrer"><img src="img/portfolio/web2.jpg" class="img-fluid" alt="第八屆日本武術交流會（2024）"></a>
-                
               </figure>
 
               <div class="portfolio-info">
@@ -495,14 +277,10 @@ function gtag_report_conversion(url) {
               </div>
             </div>
           </div>
-          
         </div>
 
       </div>
     </section><!-- #portfolio -->
-
-    
-  <!-- #testimonials -->
 
     <!--==========================
       Team Section
@@ -518,7 +296,7 @@ function gtag_report_conversion(url) {
         <div class="row">
           <div class="col-md-3 wow fadeInUp">
             <div class="member">
-              <img src="img/team-3.jpg" class="img-fluid" alt="">
+              <img src="img/team-3.jpg" class="img-fluid" alt="葉司星 Andrew">
               <p>葉司星 Andrew<br>居合道五段<br>
               於 2007 年 1 月加入香港志學會，師從日本師匠橋本憲養老師，並隨創會成員陳國安師兄、梁明達師兄及教練鄭經偉研習居合道。同年 11 月於日本新潟縣考獲居合道初段資格，此後潛心修行不輟，現任香港志學會副會長。</p>
             </div>
@@ -526,7 +304,7 @@ function gtag_report_conversion(url) {
 
           <div class="col-md-3 wow fadeInUp">
             <div class="member">
-              <img src="img/team-4.jpg" class="img-fluid" alt="">
+              <img src="img/team-4.jpg" class="img-fluid" alt="岑曉思 Hills">
               <p>岑曉思 Hills<br>居合道四段<br>
                 於 2010 年加入香港志學會，憑藉多年不懈的刻苦鍛鍊，成長為引領同門進步的核心骨幹。對日語及日本傳統文化有深入認識，深諳日本武道師徒之間的禮法與規範，深刻體會居合道的精神內涵。在日常稽古中，結合自身多年的心得與經驗，以身作則，悉心引領後輩。</p>
             </div>
@@ -534,14 +312,14 @@ function gtag_report_conversion(url) {
           
           <div class="col-md-3 wow fadeInUp">
             <div class="member">
-              <img src="img/team-1.jpg" class="img-fluid" alt="">
+              <img src="img/team-1.jpg" class="img-fluid" alt="林鴻傑 Keith">
               <p>林鴻傑 Keith<br>居合道四段<br>於 2008 年因對日本武士歷史及傳統文化抱有濃厚興趣而加入香港志學會。多年來秉持不懈的刻苦精神持續修煉，並於 2026 年順利考獲居合道四段。現同時協助處理本會日常會務及對外聯絡工作，致力推動本會發展。</p>
             </div>
           </div>
 
           <div class="col-md-3 wow fadeInUp">
             <div class="member">
-              <img src="img/team-2.jpg" class="img-fluid" alt="">
+              <img src="img/team-2.jpg" class="img-fluid" alt="劉穎聰 Peter">
               <p>劉穎聰 Peter<br>居合道三段<br>
                 早於 2016 年前已在上海開始修習居合道，其後因工作關係回流香港，並加入香港志學會繼續深造。在專注修煉居合道之前，亦曾涉獵多種日本傳統武術，藉此鍛鍊出強健的體格與紮實的力量，為日後的居合道修行奠定了深厚的根基。</p>
             </div>
@@ -588,27 +366,22 @@ function gtag_report_conversion(url) {
     <!--==========================
       Contact Section
     ============================-->
-    <!--==========================
-      Contact Section
-    ============================-->
     <section id="contact" class="wow fadeInUp">
       <div class="container">
 
         <div class="section-header">
           <h3>聯絡我們</h3>
-          <!-- <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque</p> -->
         </div>
 
         <div class="row contact-info">
-
 
           <div class="col-md-4">
             <div class="contact-address">
               <i class="ion-ios-location-outline"></i>
               <h3>道場地點</h3>
               <address><a href="https://maps.app.goo.gl/iKkFrHBwrskpeVLh6" target="_blank" rel="noopener noreferrer">保安道體育館<br>逢星期四 晚上 9:00 至 11:00</a></address>
-                 <br>
-                <address><a href="https://maps.app.goo.gl/F3LBbFtLEgZ7Umc4A" target="_blank" rel="noopener noreferrer">大角咀體育館<br>逢星期六 早上 9:00 至 11:00</a></address>
+              <br>
+              <address><a href="https://maps.app.goo.gl/F3LBbFtLEgZ7Umc4A" target="_blank" rel="noopener noreferrer">大角咀體育館<br>逢星期六 早上 9:00 至 11:00</a></address>
             </div>
           </div>
 
@@ -627,16 +400,8 @@ function gtag_report_conversion(url) {
               <p><a href="mailto:shigakkai.iaido@gmail.com">shigakkai.iaido@gmail.com</a></p>
             </div>
           </div>
-          <!--
-          <div class="col-md-3">
-            <div class="contact-email">
-              <i class="ion-ios-paper-outline"></i>
-              <h3>報名表格</h3>
-              <p><a href="https://docs.google.com/forms/d/1CMKzYN3ty0YGUdyJK6bJDgqrEbBuR9qhnb4z56z8eSI/" target=_blank>Google 表格</a></p>
-            </div>
-          </div>
-          -->
-        </div>            
+
+        </div>
       </div>
     </section><!-- #contact -->
 
@@ -663,32 +428,18 @@ function gtag_report_conversion(url) {
     </div>
   </footer><!-- #footer -->
 
-  <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+  <a href="#" class="back-to-top" aria-label="返回頂部"><i class="fa fa-chevron-up"></i></a>
 
   <!-- JavaScript Libraries -->
   <script src="lib/jquery/jquery.min.js"></script>
-  <script src="lib/jquery/jquery-migrate.min.js"></script>
   <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="lib/easing/easing.min.js"></script>
   <script src="lib/superfish/hoverIntent.js"></script>
   <script src="lib/superfish/superfish.min.js"></script>
   <script src="lib/wow/wow.min.js"></script>
-  <script src="lib/waypoints/waypoints.min.js"></script>
-  <script src="lib/counterup/counterup.min.js"></script>
-  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-  <script src="lib/isotope/isotope.pkgd.min.js"></script>
-  <script src="lib/lightbox/js/lightbox.min.js"></script>
-  <script src="lib/touchSwipe/jquery.touchSwipe.min.js"></script>
-  <!-- Contact Form JavaScript File -->
-  <!--<script src="contactform/contactform.js"></script>-->
 
   <!-- Template Main Javascript File -->
   <script src="js/main.js"></script>
 
 </body>
 </html>
-
-
-
-
-
