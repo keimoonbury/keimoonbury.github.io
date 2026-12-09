@@ -1285,6 +1285,10 @@ body.mobile-nav-active #mobile-nav-toggle {
   color: #333;
 }
 
+#team .member .trainer-rank {
+  color: #ff0000;
+}
+
 #team .member .member-info {
   opacity: 0;
   display: flex;
