@@ -9,7 +9,8 @@ Official static website for **Hong Kong Shigakkai (香港志學會)**, practicin
 - `ja.html` — Japanese (`ja`) landing page
 - `css/style.css` — Site stylesheet
 - `js/main.js` — Navigation, dropdown language switcher, smooth scrolling, and animation initialization
-- `img/` — Club emblem, hero, gallery, and instructor images
+- `sw.js` — Service worker that caches same-origin images for 24 hours
+- `img/` — Original club, hero, gallery, and instructor images, plus mobile WebP variants
 - `lib/` — Bundled Bootstrap 4, jQuery, Font Awesome, Ionicons, Superfish, Easing, and WOW.js assets
 - `CNAME` — Custom domain configuration (`hk-iaido.com`)
-- `robots.txt` & `sitemap.xml` — Search engine crawling and multilingual sitemap metadata
+- `robots.txt` & `sitemap.xml` — Crawl rules and the multilingual sitemap
