@@ -15,6 +15,10 @@ body {
   line-height: 1.7;
 }
 
+picture {
+  display: block;
+}
+
 a {
   color: #ff0000;
   transition: 0.5s;
@@ -166,6 +170,11 @@ h1, h2, h3, h4, h5, h6 {
   position: absolute;
   inset: 0;
   z-index: 0;
+}
+
+#intro .carousel-background picture {
+  width: 100%;
+  height: 100%;
 }
 
 #intro .carousel-background img {
@@ -1020,6 +1029,23 @@ body.mobile-nav-active #mobile-nav-toggle {
   background-size: cover;
   padding: 60px 0 0 0;
   position: relative;
+}
+
+@media (max-width: 768px) {
+  #about {
+    background-image: url("../img/about-bg-mobile.webp");
+    background-attachment: scroll;
+  }
+
+  #call-to-action {
+    background-image: linear-gradient(rgba(0, 142, 99, 0.1), rgba(0, 0, 0, 0.1)), url("../img/call-to-action-bg-mobile.webp");
+    background-attachment: scroll;
+  }
+
+  #facts {
+    background-image: url("../img/facts-bg-mobile.webp");
+    background-attachment: scroll;
+  }
 }
 
 #facts::before {

@@ -65,7 +65,7 @@ jQuery(document).ready(function($) {
     '<div id="portfolio-modal" class="portfolio-modal" role="dialog" aria-modal="true" aria-label="Portfolio gallery">' +
       '<button type="button" class="portfolio-modal-close" aria-label="Close gallery">&times;</button>' +
       '<button type="button" class="portfolio-modal-prev" aria-label="Previous image"><i class="fa fa-chevron-left" aria-hidden="true"></i></button>' +
-      '<div class="portfolio-modal-content"><img src="" alt=""><p class="portfolio-modal-counter"></p></div>' +
+      '<div class="portfolio-modal-content"><picture><source media="(max-width: 768px)" type="image/webp" srcset=""><img src="" alt=""></picture><p class="portfolio-modal-counter"></p></div>' +
       '<button type="button" class="portfolio-modal-next" aria-label="Next image"><i class="fa fa-chevron-right" aria-hidden="true"></i></button>' +
     '</div>'
   );
@@ -74,8 +74,11 @@ jQuery(document).ready(function($) {
     if (!currentGallery.length) return;
     currentIndex = (index + currentGallery.length) % currentGallery.length;
     var $modal = $('#portfolio-modal');
+    var imagePath = currentGallery[currentIndex];
+    $modal.find('.portfolio-modal-content source')
+      .attr('srcset', imagePath.replace(/\.(jpe?g)$/i, '-mobile.webp'));
     $modal.find('.portfolio-modal-content img')
-      .attr('src', currentGallery[currentIndex])
+      .attr('src', imagePath)
       .attr('alt', 'Gallery image ' + (currentIndex + 1));
     $modal.find('.portfolio-modal-counter')
       .text((currentIndex + 1) + ' / ' + currentGallery.length);
