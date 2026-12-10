@@ -207,13 +207,13 @@ h1, h2, h3, h4, h5, h6 {
 #intro h2 {
   color: #fff;
   margin-bottom: 30px;
-  font-size: 48px;
+  font-size: 64px;
   font-weight: 700;
 }
 
 @media (max-width: 768px) {
   #intro h2 {
-    font-size: 28px;
+    font-size: 36px;
   }
 }
 
@@ -221,13 +221,13 @@ h1, h2, h3, h4, h5, h6 {
   width: 85%;
   margin: 0 auto 30px auto;
   color: #fff;
-  font-size: 17px;
+  font-size: 20px;
   line-height: 1.75;
 }
 
 @media (max-width: 768px) {
   #intro p {
-    font-size: 15px;
+    font-size: 18px;
   }
 }
 
