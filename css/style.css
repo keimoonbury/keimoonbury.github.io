@@ -996,6 +996,55 @@ body.mobile-nav-active #mobile-nav-toggle {
   padding-bottom: 0;
 }
 
+#external-links {
+  padding: 60px 0;
+}
+
+#external-links .row {
+  row-gap: 20px;
+}
+
+#external-links .external-link-card {
+  height: 100%;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #d5d7da;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+}
+
+#external-links .external-link-card h4 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+#external-links .external-link-card h4 a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#external-links .external-link-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex: 0 0 32px;
+}
+
+#external-links .external-link-card a {
+  color: #333;
+}
+
+#external-links .external-link-card a:hover {
+  color: #ff0000;
+}
+
+#external-links .external-link-card p {
+  margin: 0;
+  color: #666;
+}
+
 #skills .progress {
   height: 35px;
   margin-bottom: 10px;
@@ -1989,6 +2038,7 @@ body.mobile-nav-active #mobile-nav-toggle {
   #portfolio,
   #team,
   #skills,
+  #external-links,
   #contact {
     padding: 44px 0 28px;
   }
