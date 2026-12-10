@@ -1,5 +1,91 @@
 jQuery(document).ready(function($) {
 
+  // Local portfolio galleries
+  var portfolioGalleries = {
+    gallery5: [
+      'img/portfolio/gallery2/IMG_20250928_133204.jpg',
+      'img/portfolio/gallery2/IMG_20250928_134012.jpg',
+      'img/portfolio/gallery2/IMG_20250928_134102.jpg',
+      'img/portfolio/gallery2/IMG_20250928_134418.jpg',
+      'img/portfolio/gallery2/IMG_20250928_135145.jpg',
+      'img/portfolio/gallery2/IMG_20250928_162757.jpg'
+    ],
+    gallery4: [
+      'img/portfolio/gallery5/WhatsApp%20Image%202026-11-15%20at%209.20.43%20PM%20(1).jpeg',
+      'img/portfolio/gallery5/WhatsApp%20Image%202026-11-15%20at%209.20.43%20PM.jpeg',
+      'img/portfolio/gallery5/WhatsApp%20Image%202026-11-15%20at%209.20.48%20PM.jpeg',
+      'img/portfolio/gallery5/WhatsApp%20Image%202026-11-15%20at%209.20.54%20PM.jpeg',
+      'img/portfolio/gallery5/WhatsApp%20Image%202026-11-15%20at%209.20.59%20PM.jpeg',
+      'img/portfolio/gallery5/WhatsApp%20Image%202026-11-15%20at%209.22.13%20PM%20(1).jpeg'
+    ],
+    gallery3: [
+      'img/portfolio/gallery4/IMG-20261118-WA0005.jpg',
+      'img/portfolio/gallery4/IMG-20261118-WA0006.jpg'
+    ],
+    gallery2: [
+      'img/portfolio/gallery3/1778595148754.jpg',
+      'img/portfolio/gallery3/1778595157168.jpg',
+      'img/portfolio/gallery3/1778595157420.jpg',
+      'img/portfolio/gallery3/IMG-20260510-WA0030.jpg'
+    ],
+    gallery1: [
+      'img/portfolio/gallery1/IMG-20250628-WA0004.jpg',
+      'img/portfolio/gallery1/IMG-20250628-WA0012.jpg',
+      'img/portfolio/gallery1/IMG-20250821-WA0004~2.jpg',
+      'img/portfolio/gallery1/IMG-20250821-WA0006~2.jpg',
+      'img/portfolio/gallery1/IMG-20250821-WA0007~2.jpg'
+    ]
+  };
+
+  var currentGallery = [];
+  var currentIndex = 0;
+
+  $('body').append(
+    '<div id="portfolio-modal" class="portfolio-modal" role="dialog" aria-modal="true" aria-label="Portfolio gallery">' +
+      '<button type="button" class="portfolio-modal-close" aria-label="Close gallery">&times;</button>' +
+      '<button type="button" class="portfolio-modal-prev" aria-label="Previous image"><i class="fa fa-chevron-left" aria-hidden="true"></i></button>' +
+      '<div class="portfolio-modal-content"><img src="" alt=""><p class="portfolio-modal-counter"></p></div>' +
+      '<button type="button" class="portfolio-modal-next" aria-label="Next image"><i class="fa fa-chevron-right" aria-hidden="true"></i></button>' +
+    '</div>'
+  );
+
+  function showPortfolioImage(index) {
+    if (!currentGallery.length) return;
+    currentIndex = (index + currentGallery.length) % currentGallery.length;
+    var $modal = $('#portfolio-modal');
+    $modal.find('.portfolio-modal-content img')
+      .attr('src', currentGallery[currentIndex])
+      .attr('alt', 'Gallery image ' + (currentIndex + 1));
+    $modal.find('.portfolio-modal-counter')
+      .text((currentIndex + 1) + ' / ' + currentGallery.length);
+  }
+
+  function closePortfolioGallery() {
+    $('#portfolio-modal').removeClass('show');
+    $('body').removeClass('portfolio-modal-open');
+  }
+
+  $(document).on('click', '.portfolio-gallery', function(e) {
+    e.preventDefault();
+    currentGallery = portfolioGalleries[$(this).data('gallery')] || [];
+    showPortfolioImage(0);
+    $('#portfolio-modal').addClass('show');
+    $('body').addClass('portfolio-modal-open');
+  });
+
+  $(document).on('click', '.portfolio-modal-close', closePortfolioGallery);
+  $(document).on('click', '.portfolio-modal-prev', function() { showPortfolioImage(currentIndex - 1); });
+  $(document).on('click', '.portfolio-modal-next', function() { showPortfolioImage(currentIndex + 1); });
+  $(document).on('click', '#portfolio-modal', function(e) {
+    if (e.target === this) closePortfolioGallery();
+  });
+  $(document).on('keydown', function(e) {
+    if (!$('#portfolio-modal').hasClass('show')) return;
+    if (e.key === 'Escape') closePortfolioGallery();
+    if (e.key === 'ArrowLeft') showPortfolioImage(currentIndex - 1);
+    if (e.key === 'ArrowRight') showPortfolioImage(currentIndex + 1);
+  });
+
   // Back to top button
   $(window).scroll(function() {
     if ($(this).scrollTop() > 100) {
