@@ -2,6 +2,21 @@ jQuery(document).ready(function($) {
 
   // Local portfolio galleries
   var portfolioGalleries = {
+    gallery6: [
+      'img/portfolio/gallery6/IMG_20261011_141752.jpg',
+      'img/portfolio/gallery6/IMG_20261011_145937.jpg',
+      'img/portfolio/gallery6/IMG_20261011_150045.jpg',
+      'img/portfolio/gallery6/IMG_20261011_151417.jpg',
+      'img/portfolio/gallery6/IMG_20261011_151540.jpg',
+      'img/portfolio/gallery6/IMG_20261011_151842.jpg',
+      'img/portfolio/gallery6/IMG-20261011-WA0020.jpg',
+      'img/portfolio/gallery6/IMG-20261011-WA0023.jpg',
+      'img/portfolio/gallery6/IMG-20261011-WA0028.jpg',
+      'img/portfolio/gallery6/IMG-20261011-WA0031.jpg',
+      'img/portfolio/gallery6/IMG-20261011-WA0035.jpg',
+      'img/portfolio/gallery6/IMG-20261013-WA0000.jpg',
+      'img/portfolio/gallery6/IMG-20261013-WA0007.jpg'
+    ],
     gallery5: [
       'img/portfolio/gallery2/IMG_20250928_133204.jpg',
       'img/portfolio/gallery2/IMG_20250928_134012.jpg',
