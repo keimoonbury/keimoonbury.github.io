@@ -1729,3 +1729,152 @@ body.mobile-nav-active #mobile-nav-toggle {
   font-size: 13px;
   color: #ddd;
 }
+
+@media (max-width: 991px) {
+  #header {
+    padding: calc(12px + env(safe-area-inset-top, 0px)) 0 12px;
+    min-height: 64px;
+  }
+
+  #header.header-scrolled {
+    padding: calc(10px + env(safe-area-inset-top, 0px)) 0 10px;
+    min-height: 60px;
+  }
+
+  #header #logo {
+    max-width: calc(100% - 60px);
+  }
+
+  #header #logo h1 {
+    font-size: clamp(22px, 6.6vw, 28px);
+    letter-spacing: 1px;
+  }
+
+  #header #logo h1 a,
+  #header #logo h1 a:hover {
+    padding-left: 8px;
+    border-left-width: 3px;
+  }
+
+  #mobile-nav-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin: calc(8px + env(safe-area-inset-top, 0px)) calc(12px + env(safe-area-inset-right, 0px)) 0 0;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.24);
+  }
+
+  #mobile-nav {
+    left: -300px;
+    width: min(300px, 85vw);
+    padding-top: calc(18px + env(safe-area-inset-top, 0px));
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  body.mobile-nav-active #mobile-nav {
+    left: 0;
+  }
+
+  #mobile-nav ul li a {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 14px;
+  }
+
+  #mobile-nav ul .menu-has-children > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  #intro {
+    display: block;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  #intro .carousel-item {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  #intro .carousel-container {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: calc(88px + env(safe-area-inset-top, 0px)) 20px 72px;
+  }
+
+  #intro h2 {
+    margin-bottom: 20px;
+    font-size: clamp(30px, 8vw, 36px);
+  }
+
+  #intro p {
+    width: 100%;
+    max-width: 38rem;
+    margin-bottom: 0;
+    font-size: clamp(16px, 4.5vw, 18px);
+    line-height: 1.65;
+  }
+
+  #intro .carousel-control-prev,
+  #intro .carousel-control-next {
+    width: 12%;
+  }
+
+  #about,
+  #services,
+  #training,
+  #portfolio,
+  #team,
+  #skills,
+  #contact {
+    padding: 44px 0 28px;
+  }
+
+  #about {
+    background-attachment: scroll;
+  }
+
+  .section-header h3 {
+    font-size: clamp(24px, 6vw, 30px);
+    padding-bottom: 12px;
+  }
+
+  .section-header p {
+    padding-bottom: 20px;
+  }
+
+  #portfolio .portfolio-item figure {
+    height: clamp(180px, 62vw, 240px);
+  }
+
+  #contact .form input,
+  #contact .form textarea {
+    font-size: 16px;
+  }
+
+  #contact .form button[type="submit"] {
+    min-height: 44px;
+  }
+
+  .back-to-top {
+    right: calc(15px + env(safe-area-inset-right, 0px));
+    bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .portfolio-modal {
+    padding: calc(60px + env(safe-area-inset-top, 0px)) 50px calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}
