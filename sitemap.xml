@@ -2,27 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://hk-iaido.com/</loc>
+    <loc>https://www.hk-iaido.com/</loc>
     <lastmod>2026-12-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hk-iaido.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://hk-iaido.com/en.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://hk-iaido.com/ja.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hk-iaido.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hk-iaido.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hk-iaido.com/en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.hk-iaido.com/ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hk-iaido.com/" />
   </url>
   <url>
-    <loc>https://hk-iaido.com/en.html</loc>
+    <loc>https://www.hk-iaido.com/en.html</loc>
     <lastmod>2026-12-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hk-iaido.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://hk-iaido.com/en.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://hk-iaido.com/ja.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hk-iaido.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hk-iaido.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hk-iaido.com/en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.hk-iaido.com/ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hk-iaido.com/" />
   </url>
   <url>
-    <loc>https://hk-iaido.com/ja.html</loc>
+    <loc>https://www.hk-iaido.com/ja.html</loc>
     <lastmod>2026-12-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hk-iaido.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://hk-iaido.com/en.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://hk-iaido.com/ja.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hk-iaido.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.hk-iaido.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hk-iaido.com/en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.hk-iaido.com/ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hk-iaido.com/" />
   </url>
 </urlset>
